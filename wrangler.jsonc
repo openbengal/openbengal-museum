@@ -1,0 +1,6 @@
+{
+  // Serves the museum as static files. No server code.
+  "name": "openbengal-museum",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./site" }
+}
